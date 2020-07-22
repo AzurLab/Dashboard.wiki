@@ -64,6 +64,8 @@
 
     支持自动导入包名列表，格式为每行一个包名，可从SSR、V2rayNG、Kitsunebi等导出
 
+    注意：如果DNS enhanced mod 使用fake-ip，黑名单可能无法正常使用。
+
 10. **设置**
 
     用于锁定/解锁 1. 3. 4. 自动切换的页面，修改收藏夹
@@ -102,7 +104,11 @@
 
 6. **自动修改**
 
-    自动修改基础配置以适配 Clash for Magisk，您也可以自定义，需要完整填入配置文件中 proxies: 之前的全部内容
+    自动修改基础配置以适配 Clash for Magisk，可选DNS enhanced mod redir-host或者 fake-ip，具体配置参考[Clash 配置说明](https://github.com/Dreamacro/clash/wiki/configuration)
+
+    您也可以自定义，需要完整填入配置文件中 proxies: 之前的全部内容
+
+    注意：fake-ip模式下，黑名单可能不能正常使用
 
 7. **编辑配置**
 
