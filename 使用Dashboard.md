@@ -15,7 +15,7 @@
 
 ### 侧边栏：
 
-1. **控制面板**：
+1. **控制面板**
 
     控制面板默认为 [razord](http://clash.razord.top/)
 如果已经在控制面板页面，再次点击切换至 [yacd](http://yacd.haishan.me/)
