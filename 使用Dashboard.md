@@ -114,7 +114,7 @@
 
 9. **打开终端**
 
-     打开 Termux，同时复制 `./subconverter/subconverter\n` 至剪贴板
+    打开 Termux，同时复制 `./subconverter/subconverter\n` 至剪贴板
 
 10.  **下载订阅**
 
