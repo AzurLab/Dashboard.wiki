@@ -1,5 +1,3 @@
-# 使用Dashboard
-
 ## 启动CFM
 
 0. 安装Clash for Magisk模块，重启
