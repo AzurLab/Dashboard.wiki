@@ -116,7 +116,7 @@
 
     打开 Termux，同时复制 `./subconverter/subconverter\n` 至剪贴板
 
-10.  **下载订阅**
+10. **下载订阅**
 
     支持订阅，并可以记住订阅。
 
