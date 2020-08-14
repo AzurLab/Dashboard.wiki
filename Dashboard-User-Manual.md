@@ -73,10 +73,10 @@
     用于锁定/解锁 1. 3. 4. 自动切换的页面，修改收藏夹
 
 
-11. **Tun模式**
+11. **Premium 模式**
 
-    开启Tun模式之后，Dashboard所有功能将对 
- [Clash Tun for Magisk]() 适配，需要授予su权限来启动或停止 [Clash Tun for Magisk]()
+    开启 Premium 模式之后，Dashboard 所有功能将对 
+ [Clash Premium for Magisk]() 适配，需要授予su权限来启动或停止 [Clash Premium for Magisk]()
 
 12. **反馈**
 
@@ -122,9 +122,13 @@
 
 9. **打开终端**
 
-    打开 Termux，同时复制 `./subconverter/subconverter\n` 至剪贴板
+    打开 Termux，同时复制一段命令至剪贴板，默认为`./subconverter/subconverter\n`
 
-10. **下载订阅**
+10. **订阅转换**
+
+    自动拼接 subconverter 链接，自动 encode
+
+11. **下载订阅**
 
     下载订阅和导入配置时，旧的配置文件将会被清理并自动备份，如果下载失败，请在此项对话框恢复，这不会影响您的手动备份
 
