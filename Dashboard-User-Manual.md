@@ -84,7 +84,7 @@
 
 12. **Subconverter**
 
-    自动部署Subconverter到Termux的Home目录，在`lua/sc_snippets.lua`以以下格式写入的额外文件，将随subconverter一起下载，并随解压一起复制
+    自动部署Subconverter到Termux的Home目录，在`$data/lua/sc_snippets.lua`以以下格式写入的额外文件，将随subconverter一起下载，并随解压一起复制，也可以直接放入`$data/subconverter`
 
     `download("下载链接",path4,"subconverter/snippets/文件名")`
 
