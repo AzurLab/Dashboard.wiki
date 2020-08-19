@@ -82,6 +82,13 @@
     开启 Premium 模式之后，Dashboard 所有功能将对 
  [Clash Premium for Magisk]() 适配，需要授予su权限来启动或停止 [Clash Premium for Magisk]()
 
+12. **Subconverter**
+
+    自动部署Subconverter到Termux的Home目录，在`lua/sc_snippets.lua`以以下格式写入的额外文件，将随subconverter一起下载，并随解压一起复制
+
+    `download("下载链接",path4,"subconverter/snippets/文件名")`
+
+
 12. **反馈**
 
 13. **退出**
