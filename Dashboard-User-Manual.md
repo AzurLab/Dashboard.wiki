@@ -13,6 +13,8 @@
 
 ## 全部功能说明
 
+> 如无特殊说明，文件均存储于`/Android/data/com.dashboard`
+
 ### 侧边栏：
 
 1. **控制面板**
@@ -84,7 +86,7 @@
 
 12. **Subconverter**
 
-    自动部署Subconverter到Termux的Home目录，在`$data/lua/sc_snippets.lua`以以下格式写入的额外文件，将随subconverter一起下载，并随解压一起复制，也可以直接放入`$data/subconverter`
+    自动部署Subconverter到Termux的Home目录，在`/lua/sc_snippets.lua`以以下格式写入的额外文件，将随subconverter一起下载，并随解压一起复制，也可以直接放入`/subconverter`
 
     `download("下载链接",path4,"subconverter/snippets/文件名")`
 
