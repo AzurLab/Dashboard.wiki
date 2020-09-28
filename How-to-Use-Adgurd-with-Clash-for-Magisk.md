@@ -73,5 +73,9 @@
 ### 附一些Adguard规则
 
 - [anti-AD](https://github.com/privacy-protection-tools/anti-AD)  
-    anti-AD是目前中文区命中率最高的广告过滤列表，实现了精确的广告屏蔽和隐私保护。
+    > anti-AD是目前中文区命中率最高的广告过滤列表，实现了精确的广告屏蔽和隐私保护
     https://anti-ad.net/easylist.txt
+
+- [neoHosts](https://github.com/neofelhz/neohosts)  
+    > 自由、负责、克制 的去广告 Hosts
+    https://github.com/neofelhz/neohosts
