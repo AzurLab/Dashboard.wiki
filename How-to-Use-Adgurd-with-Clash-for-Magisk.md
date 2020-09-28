@@ -45,7 +45,10 @@
 
 根据前面提到的Clash的配置，这里我们填写`127.0.0.1:1053`，保存
 
+<details>
+  <summary>示例图片(点击展开)</summary>
 ![](https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231408.jpg)
+</details>
 
 ### 配置代理
 
@@ -53,7 +56,10 @@
 
 同样，根据Clash的配置，代理类型选择SOCKS5，代理主机填写`127.0.0.1`，端口填写`7891`，保存
 
+<details>
+  <summary>示例图片(点击展开)</summary>
 ![](https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231327.jpg)
+</details>
 
 > 设置>网络>过滤方式
 
@@ -64,3 +70,6 @@
 
 ### 附一些Adguard规则
 
+- [anti-AD](https://github.com/privacy-protection-tools/anti-AD)
+    anti-AD是目前中文区命中率最高的广告过滤列表，实现了精确的广告屏蔽和隐私保护。
+    https://anti-ad.net/easylist.txt
