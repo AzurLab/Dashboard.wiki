@@ -45,6 +45,8 @@
 
 根据前面提到的Clash的配置，这里我们填写`127.0.0.1:1053`，保存
 
+![](https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231408.jpg)
+
 ### 配置代理
 
 > 设置>网络>代理>添加代理
