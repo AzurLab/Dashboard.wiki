@@ -53,6 +53,8 @@
 
 同样，根据Clash的配置，代理类型选择SOCKS5，代理主机填写`127.0.0.1`，端口填写`7891`，保存
 
+![](https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231327.jpg)
+
 > 设置>网络>过滤方式
 
 选择本地VPN
