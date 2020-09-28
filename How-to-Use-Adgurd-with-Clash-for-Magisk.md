@@ -4,7 +4,7 @@
 
 ### 准备工作
 
-以下是Clash for Magisk配置文件的部分参数，仅供参考，不需要一样
+以下是Clash for Magisk配置文件的部分参数，仅供参考，不需要一样：
 
     port: 7890
     socks-port: 7891
@@ -31,7 +31,7 @@
 
 #### 对于Clash Premium For Magisk
 
-**暂不可用**
+**!!仅代理 暂不可用!!**
 
 编辑appid.list，删去默认的`ALL`，使文件成为空白
 
