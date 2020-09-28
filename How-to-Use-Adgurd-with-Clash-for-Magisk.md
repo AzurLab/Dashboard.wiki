@@ -1,5 +1,6 @@
 
 以下是Clash for Magisk配置文件的部分参数，仅供参考
+
     port: 7890
     socks-port: 7891
     redir-port: 7892
@@ -24,6 +25,7 @@
 
 
 对于Clash Premium For Magisk
+
 编辑appid.list，删去默认的`ALL`，使文件成为空白
 
 然后启动Clash Premium
