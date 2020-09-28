@@ -61,3 +61,6 @@
 
 
 最后开启Adguard，即可同时使用Clash For Magisk与Adguard
+
+### 附一些Adguard规则
+
