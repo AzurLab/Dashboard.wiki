@@ -1,4 +1,6 @@
-
+# 同时使用Adguard和Clash模块
+## 配置Clash模块
+###准备工作
 以下是Clash for Magisk配置文件的部分参数，仅供参考，不需要一样
 
     port: 7890
@@ -15,26 +17,35 @@
 
 注意到 `sock-port: 7891` 和 `dns:` 下的 `listen: 0.0.0.0:1053`，等下在Adguard需要用到这两个参数
 
-以仅代理的方式运行Clash
-对于Clash For Magisk
+### 以仅代理的方式运行Clash
+
+####对于Clash For Magisk
 
 编辑starter.yaml文件，将默认的`mode: redirect`修改为`mode: proxy-only`
 
 然后再启动Clash
 
 
-对于Clash Premium For Magisk
+####对于Clash Premium For Magisk
+**暂不可用**
 
 编辑appid.list，删去默认的`ALL`，使文件成为空白
 
 然后启动Clash Premium
 
-配置Adguard
-
+## 配置Adguard
+### 配置DNS
 设置>DNS>选择DNS>添加自定义DNS
-根据刚才Clash的配置，我们这里填写`127.0.0.1:1053`，保存
 
+根据刚才Clash的配置，我们这里填写`127.0.0.1:1053`，保存
+### 配置代理
 设置>网络>代理>添加代理
+
 代理类型选择SOCKS5，代理主机填写`127.0.0.1`，端口填写`7891`，保存并选择
 
-然后开启Adguard，即可同时使用Clash For Magisk与Adguard
+网络>过滤方式
+
+选择本地VPN
+
+
+最后开启Adguard，即可同时使用Clash For Magisk与Adguard
