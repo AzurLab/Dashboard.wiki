@@ -47,7 +47,8 @@
 
 <details>
   <summary>示例图片(点击展开)</summary>
-  <img src="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231408.jpg" alt="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231408.jpg">
+
+<img src="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231408.jpg" alt="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231408.jpg">
 </details>
 
 ### 配置代理
@@ -58,7 +59,8 @@
 
 <details>
   <summary>示例图片(点击展开)</summary>
-  <img src="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231327.jpg" alt="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231327.jpg">
+
+<img src="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231327.jpg" alt="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231327.jpg">
 </details>
 
 > 设置>网络>过滤方式
