@@ -2,7 +2,7 @@
 
 0. 安装Clash for Magisk模块
 
-0. 建议安装[Busybox NDK模块](https://github.com/Magisk-Modules-Repo/busybox-ndk)
+0. 建议安装[Busybox NDK模块](https://github.com/Magisk-Modules-Repo/busybox-ndk)，否则部分功能不生效
 
 1. 打开Dashboard App，右上角菜单，选择更新GeoIP，无需输入地址，点击确定来下载GeoIP文件，这是Clash工作所需要的文件。
 
