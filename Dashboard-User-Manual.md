@@ -88,10 +88,16 @@
 
 12. **Subconverter**
 
-    自动部署Subconverter到Termux的Home目录，在`/lua/sc_snippets.lua`以以下格式写入的额外文件，将随subconverter一起下载，并随解压一起复制，也可以直接放入`/subconverter`
-
+    自动部署Subconverter到Termux的Home目录，编写`/config/scSnippets.lua`，将随subconverter的下载一起执行，而放入`/subconverter`的文件，将随解压一起复制
+    典型实例：
     `download("下载链接",path4,"subconverter/snippets/文件名")`
+    其中`path4`为内建变量，等效于Dashboard数据目录
 
+    此外，编写`config/scPref.lua`，也将在解压后执行
+    典型实例：
+    `os.execute([[su -c 'sed -i -E s,^default_url=$,default_url=!!import:snippets/url.txt, /data/data/com.termux/files/home/subconverter/pref.ini']])
+print("自动配置成功")`
+    此代码将subconverter的default_url配置为!!import:snippets/url.txt,并在执行后发出提示
 
 12. **反馈**
 
