@@ -100,8 +100,7 @@
 
     典型实例：
 
-    `os.execute([[su -c 'sed -i -E s,^default_url=$,default_url=!!import:snippets/url.txt, /data/data/com.termux/files/home/subconverter/pref.ini']])
-
+    `os.execute([[su -c 'sed -i -E s,^default_url=$,default_url=!!import:snippets/url.txt,/data/data/com.termux/files/home/subconverter/pref.ini']])
 print("自动配置成功")`
 
     此代码将subconverter的default_url配置为!!import:snippets/url.txt,并在执行后发出提示
