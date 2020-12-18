@@ -78,12 +78,6 @@
 
     https://anti-ad.net/easylist.txt
 
-- [neoHosts](https://github.com/neofelhz/neohosts)
- 
-    > 自由、负责、克制 的去广告 Hosts
-
-   https://cdn.jsdelivr.net/gh/neoFelhz/neohosts@gh-pages/full/hosts.txt
-
 - [ADgk](https://github.com/banbendalao/ADgk)
 
     > 适用于 AdGuard for Android 的去广告规则
@@ -97,3 +91,11 @@
     > 反自我推广,移除anti adblock,防跟踪规则列表
 
     https://cdn.jsdelivr.net/gh/cjx82630/cjxlist@master/cjx-annoyance.txt
+
+### 其他(非adg)规则
+
+- [neoHosts](https://github.com/neofelhz/neohosts)
+ 
+    > 自由、负责、克制 的去广告 Hosts
+
+   https://cdn.jsdelivr.net/gh/neoFelhz/neohosts@gh-pages/full/hosts.txt
