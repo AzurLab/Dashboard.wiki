@@ -72,13 +72,28 @@
 
 ### 附一些Adguard规则
 
-- [anti-AD](https://github.com/privacy-protection-tools/anti-AD)  
+- [anti-AD](https://github.com/privacy-protection-tools/anti-AD)
+
     > anti-AD是目前中文区命中率最高的广告过滤列表，实现了精确的广告屏蔽和隐私保护
 
     https://anti-ad.net/easylist.txt
 
-- [neoHosts](https://github.com/neofelhz/neohosts)  
+- [neoHosts](https://github.com/neofelhz/neohosts)
+ 
     > 自由、负责、克制 的去广告 Hosts
 
- 
    https://cdn.jsdelivr.net/gh/neoFelhz/neohosts@gh-pages/full/hosts.txt
+
+- [ADgk](https://github.com/banbendalao/ADgk)
+
+    > 适用于 AdGuard for Android 的去广告规则
+
+    https://cdn.jsdelivr.net/gh/banbendalao/ADgk@master/ADgk.txt
+
+    https://cdn.jsdelivr.net/gh/banbendalao/ADgk@master/kill-baidu-ad.txt
+
+- [CJX-Annoyance List](https://github.com/cjx82630/cjxlist)
+
+    > 反自我推广,移除anti adblock,防跟踪规则列表
+
+    https://cdn.jsdelivr.net/gh/cjx82630/cjxlist@master/cjx-annoyance.txt
