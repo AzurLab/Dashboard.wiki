@@ -1,4 +1,4 @@
-# 同时使用Adguard和Clash模块
+# 如何同时使用Adguard和Clash模块
 
 ## 配置Clash模块
 
@@ -75,7 +75,7 @@
 <details>
   <summary>示例图片(点击展开)</summary>
 
-<img src="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231327.jpg" alt="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231327.jpg">
+<img src="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/Screenshot_2020-12-24-00-18-11-680_com.adguard.android.jpg" alt="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/Screenshot_2020-12-24-00-18-11-680_com.adguard.android.jpg">
 </details>
 
 最后开启Adguard，即可同时使用Clash For Magisk与Adguard
