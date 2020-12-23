@@ -31,9 +31,7 @@
 
 #### 对于Clash Premium For Magisk
 
-**!!仅代理 暂不可用!!**
-
-编辑appid.list，删去默认的`ALL`，使文件成为空白
+编辑appid.list，删去默认的`ALL`，写入`onlyproxy` 或配置为白名单
 
 然后启动Clash Premium
 
