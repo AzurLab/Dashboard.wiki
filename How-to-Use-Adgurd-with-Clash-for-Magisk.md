@@ -18,7 +18,7 @@
       ipv6: false
       listen: 0.0.0.0:1053
 
-注意到 `sock-port: 7891` 和 `dns:` 下的 `listen: 0.0.0.0:1053`，等下在Adguard需要用到这两个参数
+注意到 `socks-port: 7891` 和 `dns:` 下的 `listen: 0.0.0.0:1053`，等下在Adguard需要用到这两个参数
 
 ### 以仅代理的方式运行Clash
 
@@ -27,7 +27,6 @@
 编辑starter.yaml文件，将默认的`mode: redirect`修改为`mode: proxy-only`
 
 然后再启动Clash
-
 
 #### 对于Clash Premium For Magisk
 
@@ -65,10 +64,23 @@
 
 选择本地VPN
 
+### 绕过CPFM
+
+在Adguard中，默认绕过了CFM，但没有绕过CPFM，如果您是CFM使用者，那么可以跳过此步，直接开始使用了
+
+> 设置>高级>低级设置>pref.excluded.packages
+
+在末尾新建一行，填入`1015`，保存
+
+<details>
+  <summary>示例图片(点击展开)</summary>
+
+<img src="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231327.jpg" alt="https://cdn.jsdelivr.net/gh/Dashboard2/Dashboard@master/pic/IMG_20200928_231327.jpg">
+</details>
 
 最后开启Adguard，即可同时使用Clash For Magisk与Adguard
 
-### 附一些Adguard规则
+## 附一些Adguard规则
 
 - [anti-AD](https://github.com/privacy-protection-tools/anti-AD)
 
@@ -97,3 +109,5 @@
     > 自由、负责、克制 的去广告 Hosts
 
    https://cdn.jsdelivr.net/gh/neoFelhz/neohosts@gh-pages/full/hosts.txt
+
+## 另一种配置方式，是否会冲突尚存疑问
