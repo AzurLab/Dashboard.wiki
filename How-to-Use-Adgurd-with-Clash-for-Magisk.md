@@ -112,7 +112,7 @@
 
 ## 薛定谔的配置方式
 
-![](https://zh.m.wikipedia.org/wiki/File:Schrodingers_cat.svg "薛定谔的猫")
+![](https://upload.wikimedia.org/wikipedia/commons/9/91/Schrodingers_cat.svg "薛定谔的猫")
 
 本配置方式处于能用和不能用的叠加态，只有当您亲自试用的时候，叠加态才会坍缩，您将观察到您可以使用，或者不能使用本方式
 
