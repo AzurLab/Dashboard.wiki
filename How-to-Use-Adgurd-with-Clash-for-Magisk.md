@@ -110,4 +110,8 @@
 
    https://cdn.jsdelivr.net/gh/neoFelhz/neohosts@gh-pages/full/hosts.txt
 
-## 另一种配置方式，是否会冲突尚存疑问
+## 薛定谔的配置方式
+
+### CFM 保持透明代理
+
+### Adugard 过滤方式使用本地http代理 自动模式
